@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Biotechnology PhD Candidate</title>
+  <meta name="description" content="Academic portfolio focusing on extremophilic microbiology, bioinformatics, structural modeling, and yeast biochemistry." />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 4rem;
+    }
+
+    /* Header / Hero */
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .role-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+      max-width: 680px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    .links a:hover {
+      border-bottom-color: var(--accent);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+    }
+
+    /* Research Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: #cbd5e1;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .card-meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .card-sub {
+      font-size: 0.88rem;
+      color: #4b5563;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #374151;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 0.35rem 0 0 1.2rem;
+      font-size: 0.94rem;
+      color: #374151;
+    }
+
+    .card ul li {
+      margin-bottom: 0.35rem;
+    }
+
+    .card a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .skill-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem 1.2rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--accent);
+      margin-bottom: 0.65rem;
+    }
+
+    .skill-group p {
+      font-size: 0.9rem;
+      color: #374151;
+      margin-bottom: 0;
+      line-height: 1.55;
+    }
+
+    /* Simple Lists (Manuscripts / Conferences) */
+    ul.clean-list {
+      list-style: none;
+    }
+
+    ul.clean-list li {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    ul.clean-list li:last-child {
+      border-bottom: none;
+    }
+
+    .status-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.12rem 0.5rem;
+      border-radius: 4px;
+      margin-left: 0.4rem;
+      vertical-align: middle;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="role-badge">PhD Candidate &middot; Biotechnology</div>
+      <h1>Your Full Name</h1>
+      <p class="tagline">
+        Thermophilic Microbiology &middot; In Silico Genome Mining &middot; CRISPR-Cas &amp; CAZyme Analysis &middot; Structural Modeling
+      </p>
+      <div class="links">
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="https://orcid.org/0000-0000-0000-0000" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#contact">Postdoc Availability</a>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am a Biotechnology PhD candidate studying the thermophilic anaerobe
+        <em>Thermoanaerobacterium virendrii</em> for consolidated bioprocessing (CBP) and butanol
+        production. My doctoral research bridges extreme microbiology and computational genomics:
+        after initiating anaerobic cultivation work in a Coy chamber (CTFUD medium, 45&nbsp;&deg;C),
+        I pivoted to large-scale <em>in silico</em> genome mining to characterize endogenous
+        CRISPR-Cas systems, carbohydrate-active enzymes (CAZymes), and protein structural
+        architectures. Combined with prior wet-lab experience in halophilic bacteria
+        (<em>Halobacillus</em> sp. GSS1, Ballygunge Science College, Calcutta University) and
+        yeast protein biochemistry (<em>Saccharomyces cerevisiae</em> BY4741, Bose Institute), I
+        bring a hybrid perspective that connects physiological constraints directly to sequence-
+        and structure-guided discovery.
+      </p>
+    </section>
+
+    <!-- Research Experience -->
+    <section id="research">
+      <h2>Research Experience</h2>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Genome Mining &amp; Structural Characterization of <em>Thermoanaerobacterium virendrii</em></span>
+          <span class="card-meta">
+            GenBank: <a href="https://www.ncbi.nlm.nih.gov/nuccore/LT906662" target="_blank" rel="noopener">LT906662</a>
+          </span>
+        </div>
+        <div class="card-sub">
+          <strong>Doctoral Research (PhD)</strong> &middot; Initiated as a 2-year project (May 2021&ndash;May 2023):
+          <em>&ldquo;Utilize a CRISPR-Cas tool for Redirecting Metabolic Flux in Thermoanaerobacterium sp. RBIIT for Butanol Production&rdquo;</em><br />
+          <strong>Supervisor:</strong> Dr. Ranjita Biswas, Department of Biotechnology, Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal
+        </div>
+        <ul>
+          <li>
+            <strong>The Question:</strong> How can the endogenous genomic machinery of
+            <em>T. virendrii</em>&mdash;particularly its CRISPR-Cas defense systems and
+            carbohydrate-active enzymes (CAZymes)&mdash;be characterized and leveraged for
+            consolidated bioprocessing (CBP) and butanol production?
+          </li>
+          <li>
+            <strong>The Approach:</strong> Following early anaerobic cultivation trials (CTFUD
+            medium, Coy anaerobic chamber, 45&nbsp;&deg;C), I transitioned to a comprehensive
+            <em>in silico</em> workflow integrating comparative genomics (BLASTn/p, COBALT,
+            MultAlin, JGI IMG/M), specialized locus annotation (CRISPRCasFinder, CRISPRCasTyper,
+            dbCAN3, PHASTER, InterProScan, NCBI CDD), and 3D structure-guided analysis
+            (AlphaFold3, PyMOL, ChimeraX, Discovery Studio, AutoDockTools).
+          </li>
+          <li>
+            <strong>Key Outputs:</strong> Two poster presentations (BESCON 2022 at Bose
+            Institute; JIS University 2026) and doctoral manuscripts in preparation detailing
+            structural diversity and CBP potential.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Identifying the Role of Heat Shock Protein 40 (Hsp40) in Folding and Maturation of CRAF Kinase</span>
+          <span class="card-meta">Prior Research</span>
+        </div>
+        <div class="card-sub">
+          <strong>Supervisor:</strong> Dr. Atin Kumar Mandal, Division of Molecular Medicine, Bose Institute, Kolkata
+        </div>
+        <p>
+          Cultured <em>Saccharomyces cerevisiae</em> BY4741 in YPD medium and performed cell
+          lysis using a bead beater to analyze protein expression and steady-state levels.
+          Carried out immunoprecipitation (IP) and kinase assays, alongside SDS-PAGE and GelDoc
+          imaging.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Isolation and Identification of Halophiles from Sundarbans Estuary and Study of their Molecular Osmoadaptation Strategy</span>
+          <span class="card-meta">
+            NCBI: <a href="https://www.ncbi.nlm.nih.gov/nuccore/MH298009" target="_blank" rel="noopener">MH298009</a>
+          </span>
+        </div>
+        <div class="card-sub">
+          <strong>Supervisor:</strong> Prof. Dr. Maitree Bhattacharyya, Department of Biochemistry, Ballygunge Science College, Calcutta University
+        </div>
+        <p>
+          Cultivated the halophilic bacterium <em>Halobacillus</em> sp. GSS1 in Zobell Marine
+          Broth 2216. Performed cell disruption via sonicator, UV-Visible spectrophotometry, and
+          protein profiling using SDS-PAGE.
+        </p>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Bioinformatics &amp; Structure</h3>
+          <p>
+            BLASTn/BLASTp, COBALT, MultAlin, NCBI Conserved Domain Search, InterProScan,
+            UniProt, JGI IMG/M, CRISPRCasFinder, CRISPRCasTyper, dbCAN3, PHASTER, AlphaFold3,
+            PyMOL, ChimeraX, Discovery Studio, AutoDockTools
+          </p>
+        </div>
+        <div class="skill-group">
+          <h3>Molecular &amp; Biochemistry</h3>
+          <p>
+            DNA/RNA &amp; plasmid isolation, PCR, agarose gel electrophoresis, SDS-PAGE, column
+            chromatography, immunoprecipitation (IP), kinase assays, protein expression &amp;
+            steady-state analysis
+          </p>
+        </div>
+        <div class="skill-group">
+          <h3>Microbiology &amp; Instruments</h3>
+          <p>
+            Anaerobic handling (Coy chamber, CTFUD, 45&nbsp;&deg;C), halophile &amp; yeast
+            cultivation (Zobell Marine Broth 2216, YPD), UV-Visible spectrophotometer, sonicator,
+            bead beater, GelDoc
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manuscripts -->
+    <section id="manuscripts">
+      <h2>Manuscripts</h2>
+      <ul class="clean-list">
+        <li>
+          <strong>[Manuscript Title 1]</strong> &mdash; <em>Your Name, Co-author(s)</em>
+          <span class="status-tag">In Preparation</span>
+        </li>
+        <li>
+          <strong>[Manuscript Title 2]</strong> &mdash; <em>Your Name, Co-author(s)</em>
+          <span class="status-tag">In Preparation</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Conferences -->
+    <section id="conferences">
+      <h2>Conferences</h2>
+      <ul class="clean-list">
+        <li>
+          <strong>Current Trends in Biological Sciences &ndash; III</strong> (7 April 2026)
+          &mdash; One-day seminar organized by the Department of Biosciences, JIS University, in
+          collaboration with the Microbiologist Society, India.<br />
+          <em>Poster:</em> &ldquo;Genome Analysis of <em>Thermoanaerobacterium virendrii</em> to
+          Validate its Consolidated Bio-Processing (CBP) Characteristics as a Butanol Producing
+          Strain.&rdquo;
+        </li>
+        <li>
+          <strong>4th Biological Engineering Society Conference (BESCON)</strong>
+          (4&ndash;6 November 2022) &mdash; Bose Institute, Kolkata.<br />
+          <em>Poster:</em> &ldquo;Design Endogenous CRISPR-Cas of
+          <em>Thermoanaerobacterium virendrii</em> for Production of Butanol.&rdquo;
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Open to postdoctoral and research opportunities in microbial genomics, extremophile
+        biology, and hybrid wet-lab/computational research. Reach me at
+        <a href="mailto:your.email@example.com" style="color: var(--accent); text-decoration: none; font-weight: 500;">your.email@example.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Your Full Name</span>
+      <span>Built for GitHub Pages</span>
+    </footer>
+  </div>
+</body>
+</html>
