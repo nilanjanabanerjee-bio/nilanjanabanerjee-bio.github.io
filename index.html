@@ -43,6 +43,40 @@
       border-bottom: 1px solid var(--border);
     }
 
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap-reverse;
+      margin-bottom: 1rem;
+    }
+
+    .hero-text {
+      flex: 1 1 460px;
+    }
+
+    .avatar-wrap {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: var(--accent-soft);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    
     .role-badge {
       display: inline-block;
       font-size: 0.8rem;
@@ -106,7 +140,7 @@
       margin-bottom: 0.9rem;
     }
 
-    /* Research Cards */
+    /* Research & Education Cards */
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -267,6 +301,7 @@
       <div class="links">
         <a href="mailto:rheallynilanjana@gmail.com">Personal Email</a>
         <a href="mailto:nilanjana.banerjee@makautwb.ac.in">Institute Email</a>
+        <a href="https://orcid.org/0009-0008-9794-998X" target="_blank" rel="noopener">ORCID</a>
         <a href="https://github.com/nilanjanabanerjee-bio" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/nilanjana-banerjee-7b3260ba" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://www.researchgate.net/profile/Nilanjana-Banerjee-5" target="_blank rel="noopener">ResearchGate</a>
@@ -292,10 +327,36 @@
       </p>
     </section>
 
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Ph.D. in Biotechnology</span>
+          <span class="card-meta">[2021 &ndash; Present]</span>
+        </div>
+        <p>[Biotechnology], Maulana Abul Kalam Azad University of Technology (MAKAUT), West Bengal</p>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">M.Sc. in Biotechnology</span>
+          <span class="card-meta">[2017 &ndash; 2019]</span>
+        </div>
+        <p>[Jadavpur University]</p>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">B.Sc. (Hons.) in Zoology</span>
+          <span class="card-meta">[2014 &ndash; 2017]</span>
+        </div>
+        <p>[Asutosh College / Calcutta University]</p>
+      </div>
+    </section>
+
     <!-- Research Experience -->
     <section id="research">
       <h2>Research Experience</h2>
-
+      
       <div class="card">
         <div class="card-header">
           <span class="card-title">Genome Mining &amp; Structural Characterization of <em>Thermoanaerobacterium virendrii</em></span>
